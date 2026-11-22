@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Movies.API", "Movies.API\Movies.API.csproj", "{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CORE", "CORE\CORE.csproj", "{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Movies.APP", "Movies.APP\Movies.APP.csproj", "{7396BDD3-DBE0-4C99-8FA3-75C51578F942}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Debug|x64.Build.0 = Debug|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Debug|x86.Build.0 = Debug|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Release|x64.ActiveCfg = Release|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Release|x64.Build.0 = Release|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Release|x86.ActiveCfg = Release|Any CPU
+		{0EB13DBE-1C9C-4CB5-853F-E780CA95A78E}.Release|x86.Build.0 = Release|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Debug|x64.Build.0 = Debug|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Debug|x86.Build.0 = Debug|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Release|x64.ActiveCfg = Release|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Release|x64.Build.0 = Release|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Release|x86.ActiveCfg = Release|Any CPU
+		{0F540CC6-6F0D-4B51-9366-EA9D02620AE3}.Release|x86.Build.0 = Release|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Debug|x64.Build.0 = Debug|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Debug|x86.Build.0 = Debug|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Release|x64.ActiveCfg = Release|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Release|x64.Build.0 = Release|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Release|x86.ActiveCfg = Release|Any CPU
+		{7396BDD3-DBE0-4C99-8FA3-75C51578F942}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3532EAC0-F29E-4AC5-B562-C38D84D34EE8}
+	EndGlobalSection
+EndGlobal
